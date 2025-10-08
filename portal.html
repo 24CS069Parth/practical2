@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    /* Reset and body styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #a2c2e1, #f4f9f9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Container box */
+    .container {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px 50px;
+      max-width: 700px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Heading */
+    h1 {
+      font-size: 28px;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    /* Paragraph */
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #333;
+    }
+
+    /* Emphasis on last line */
+    .highlight {
+      color: #2563eb;
+      font-weight: 600;
+      margin-top: 15px;
+      display: block;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome to Your Academic Portal</h1>
+    <p>
+      This platform is designed to support your academic journey by providing easy access to your 
+      <strong>grades, attendance, timetable, and course resources</strong>. Whether you're tracking progress, 
+      exploring new subjects, or staying up-to-date with campus events — this portal is your academic companion. 
+      Use the navigation panel to move through different sections. 
+      <span class="highlight">Your learning, your growth, your achievements.</span>
+    </p>
+  </div>
+
+</body>
+</html>
